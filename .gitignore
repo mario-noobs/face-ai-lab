@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Model weights (download separately)
+model_weights/*.pth
+model_weights/*.npy
+model_weights/*.bin
+
+# Data files (download separately)
+data/*.npy
+data/*.bin
+data/face_dataset/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Output
+img_out/
+*.jpg
+*.png
+!data/lfw_pair.txt
